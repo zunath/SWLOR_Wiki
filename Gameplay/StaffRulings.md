@@ -2,7 +2,7 @@
 title: Staff Rulings
 description: Rulings by the Staff team. Subject to change over time.
 published: true
-date: 2026-12-09T07:56:54.287Z
+date: 2026-12-09T08:00:00.728Z
 tags: rules, dm, qm, staff
 editor: markdown
 dateCreated: 2025-10-14T21:51:34.027Z
@@ -18,6 +18,7 @@ dateCreated: 2025-10-14T21:51:34.027Z
 Players intending to kill another PC must open a Ticket to discuss it with the DM Team (This includes Remnant PCs)
 
 Note: When you have made a plan to kill a PC, that Player will be informed, however Metagaming an encounter (logging off when the player hunting you logs on, for instance) will not be tolerated.
+
 You are informed so you can be kept in the loop, and the team can discuss the matter with both parties: it is not a way to escape any potential consequences.
 #
 ## Traitor Rules
