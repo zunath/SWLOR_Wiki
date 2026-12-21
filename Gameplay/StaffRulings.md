@@ -2,7 +2,7 @@
 title: Staff Rulings
 description: Rulings by the Staff team. Subject to change over time.
 published: true
-date: 2026-12-09T08:00:00.728Z
+date: 2026-12-21T00:55:52.185Z
 tags: rules, dm, qm, staff
 editor: markdown
 dateCreated: 2025-10-14T21:51:34.027Z
@@ -113,6 +113,9 @@ Should players become engaged in PVP (Player versus player) on a planet, request
 You can't use alien heads that aren't your own as a convincing disguise. There's no technology the players have to make something that's convincingly authentic.
 
 
+#
+## Rebuild Area & Changing Archetype
+Force Sensitivity, or your character's ability to access the Force is determined at character creation. With DM permission, some characters **can** transition from Standard to Force Sensitive later, through means of awakening to it via roleplay, and in even rarer instances a character can transition from Force Sensitive to Standard via other means. This all relies on contacting the DM team via a ticket to discuss. Failure to do so may see your character reverted back to their archetype prior to the change.
 
 #
 ## Ticketing
